@@ -1,4 +1,3 @@
-# require 'rails_helper'
 require 'first_matching.rb'
 
 RSpec.describe "First matching from both ends" do 
